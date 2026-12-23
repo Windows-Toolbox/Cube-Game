@@ -76,8 +76,12 @@ impl Program for CubeGame {
         p.section(t!("page.skins"), |p| {
             p.text(t!("page.skins.hint"));
             p.buttons(|b| {
-                b.button(t!("page.skins.open"), "open_images");
+                b.link(t!("page.skins.open"), "open_images");
             });
+        });
+        p.section_closed(t!("page.guide"), |p| {
+            p.text(t!("page.guide.progress"));
+            p.text(t!("page.guide.pc"));
         });
     }
 
@@ -154,6 +158,23 @@ mod tests {
         kit::texts!();
         let game = CubeGame { settings: Settings::default(), stop: Default::default(), show: Default::default() };
         kit::page::check_keys::<Settings>(|p| game.page(p, &Settings::default())).unwrap();
+    }
+
+    /// "Good to know" is folded and last; the pictures folder is a link.
+    #[test]
+    fn good_to_know_comes_last() {
+        use kit::page::{Block, ButtonLook};
+        kit::texts!();
+        kit::i18n::set_language("en");
+        let game = CubeGame { settings: Settings::default(), stop: Default::default(), show: Default::default() };
+        let settings = serde_json::to_value(Settings::default()).unwrap();
+        let mut page = Builder::new(&settings);
+        game.page(&mut page, &Settings::default());
+        let blocks = page.finish().blocks;
+        let sections: Vec<(&str, bool)> = blocks.iter().filter_map(|b| if let Block::Section { title, open, .. } = b { Some((title.as_str(), *open)) } else { None }).collect();
+        assert_eq!(sections, [("Play", true), ("Settings", true), ("Your own enemy pictures", true), ("Good to know", false)]);
+        let Block::Section { blocks, .. } = &blocks[2] else { panic!() };
+        assert!(blocks.iter().any(|b| matches!(b, Block::Buttons { buttons } if buttons[0].look == ButtonLook::Link)));
     }
 
     /// Every text id used in the code exists, in every language.

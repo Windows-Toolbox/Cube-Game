@@ -14,6 +14,7 @@ id = "cube_game"
 exe = "CubeGame.exe"
 category = { de = "Spiele", en = "Games" }
 background = false
+window = true
 name = "Cube Game"
 description = { de = "Das Spielfenster selbst ist die Arena – und es schrumpft ständig. Schieß gegen die Ränder, um es wieder aufzudrücken.", en = "The game window itself is the arena – and it keeps shrinking. Shoot its edges to push them back out." }
 button = { de = "Spielen", en = "Play" }

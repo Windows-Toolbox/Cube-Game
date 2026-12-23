@@ -40,15 +40,23 @@
     "en": "Open pictures folder"
   },
   "page.play.hint": {
-    "de": "„Spielen“ oben öffnet das Spiel. Solange es offen ist, steht das Spiel hier als „läuft“; „Stopp“ schließt es.",
-    "en": "\"Play\" above opens the game. While it is open it shows as running here; \"Stop\" closes it."
+    "de": "„Spielen“ öffnet das Spiel, „Öffnen“ holt es wieder nach vorn. „Stoppen“ im Menü ⋯ oder das Schließen des Spielfensters beendet es.",
+    "en": "“Play” opens the game, “Open” brings it to the front again. “Stop” in the menu ⋯ or closing the game window ends it."
+  },
+  "page.guide": {
+    "de": "Gut zu wissen",
+    "en": "Good to know"
+  },
+  "page.guide.progress": {
+    "de": "Dein Fortschritt (Cores, Skilltree, Karten, Ausrüstung, Bestzeiten) steht in der Datei „profile.json“ im Ordner „data“ neben dem Spiel. Updates lassen diesen Ordner in Ruhe. Zum Sichern kopierst du die Datei; für einen neuen Anfang schließt du das Spiel und löschst sie.",
+    "en": "Your progress (cores, skill tree, cards, loadout, best times) is in the file “profile.json” in the folder “data” next to the game. Updates leave this folder alone. Copy the file to back it up; to start over, close the game and delete it."
+  },
+  "page.guide.pc": {
+    "de": "Was dieses Programm an deinem PC tut:\n\n•  Es braucht keine Administratorrechte, keinen Treiber und keinen Dienst.\n•  Während eines Runs bleibt die Maus im Spielfenster. In einem Menü oder wenn du zu einem anderen Fenster wechselst, ist sie frei.\n•  Ins Internet geht das Programm nur, wenn du nach Updates suchst (GitHub).\n•  Alles, was es speichert, liegt im Ordner „data“ neben dem Spiel.",
+    "en": "What this program does to your PC:\n\n•  It needs no administrator rights, no driver and no service.\n•  During a run the mouse stays in the game window. In a menu, or when you switch to another window, it is free.\n•  The program goes online only when you check for updates (GitHub).\n•  Everything it saves is in the folder “data” next to the game."
   },
   "status.playing": {
     "de": "Läuft",
     "en": "Running"
-  },
-  "status.closed": {
-    "de": "Geschlossen",
-    "en": "Closed"
   }
 }

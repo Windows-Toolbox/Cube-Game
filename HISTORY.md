@@ -2,7 +2,7 @@
 
 Das ist die README der Python-Version (bis 18.11.2026 in `Toolbox\programs\cube_game\`, ihre Git-Geschichte liegt im
 Toolbox-Repo). Sie ist hier als Entwicklungstagebuch erhalten: was wann warum gebaut wurde. Dateinamen wie
-`game/play_scene.py` meinen die Python-Dateien; ihre Rust-Gegenstücke nennt die [README](README.md) (Abschnitt *Port*).
+`game/play_scene.py` meinen die Python-Dateien; ihre Rust-Gegenstücke nennt [DEVELOPING.md](DEVELOPING.md) (Abschnitt *The files*).
 
 ---
 
