@@ -27,8 +27,21 @@ The game itself is in English, its page in the Toolbox in German and English.
 
 ## What it needs
 
-- Windows 10 or 11, 64-bit.
+- Windows 11, 64-bit. Windows 10 should work but has not been tested, nor have virtual PCs and remote desktops. If **Smart App Control**
+  is on in Windows 11, it may block the program, because it is not signed.
 - Keyboard and mouse.
+
+## Kurz auf Deutsch
+
+Ein Arena-Shooter, bei dem das Fenster selbst die Arena ist: Es schrumpft ständig, und deine Schüsse drücken seine Ränder zurück. Das Programm gibt es ganz auf Deutsch, es läuft allein oder in der
+[Windows Toolbox](https://github.com/Windows-Toolbox/Toolbox).
+
+1. In der Toolbox unter **Programme holen** Cube Game wählen – oder das Zip von der
+   [Release-Seite](https://github.com/Windows-Toolbox/Cube-Game/releases) laden, in einen eigenen Ordner entpacken (nicht unter *Programme*) und
+   `CubeGame.exe` doppelklicken. Warnt Windows beim ersten Start: *Weitere Informationen → Trotzdem ausführen*.
+2. **Spielen** klicken. Du läufst mit WASD und zielst mit der Maus.
+
+Zum Entfernen: den Ordner löschen. Dein Spielstand liegt mit darin.
 
 ## First steps
 

@@ -16,8 +16,7 @@ around its page, the tray icon, saving the settings and updates come from the sh
 - Names of settings and of the files in `data\` stay: the player's progress lives on.
 - Texts of the page stand in `assets\i18n.json`, in German and English, in plain words. No words of place (“above”, “below”) for
   things on the page: name the button or the section.
-- Keep the checklist below up to date, and `CHANGELOG.md` if players notice a change. [HISTORY.md](HISTORY.md) is the development log
-  of the Python version (in German).
+- Keep the checklist below up to date, and `CHANGELOG.md` if players notice a change.
 
 ## Building
 

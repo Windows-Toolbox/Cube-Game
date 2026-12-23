@@ -2,3 +2,5 @@
 # settings, your progress and your own enemy pictures.
 target/
 dist/
+# The development log of the Python version: only on the developer's PC.
+/HISTORY.md
