@@ -1,8 +1,8 @@
 # Changelog
 
-## 1.0.0
+## 2.0.0
 
-First public version.
+The first version made for everybody.
 
 - The game window is the arena: it shrinks all the time, and your shots push its edges back out.
 - 18 levels from A1 to C6, and Survival.
