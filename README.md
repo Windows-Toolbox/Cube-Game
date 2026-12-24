@@ -33,7 +33,7 @@ The game itself is in English, its page in the Toolbox in German and English.
 
 ## Kurz auf Deutsch
 
-Ein Arena-Shooter, bei dem das Fenster selbst die Arena ist: Es schrumpft ständig, und deine Schüsse drücken seine Ränder zurück. Das Programm gibt es ganz auf Deutsch, es läuft allein oder in der
+Ein Arena-Shooter, bei dem das Fenster selbst die Arena ist: Es schrumpft ständig, und deine Schüsse drücken seine Ränder zurück. Das Spiel selbst ist auf Englisch, seine Seite in der Toolbox gibt es auf Deutsch. Es läuft allein oder in der
 [Windows Toolbox](https://github.com/Windows-Toolbox/Toolbox).
 
 1. In der Toolbox unter **Programme holen** Cube Game wählen – oder das Zip von der

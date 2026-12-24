@@ -2,7 +2,7 @@
 
 ## What this program does to your PC
 
-**Rights.** It needs no administrator rights, installs no driver and no service.
+**Rights.** It needs no admin rights, installs no driver and no service.
 
 **Mouse and keyboard.** During a run it keeps the mouse in the game window. In a menu, or when you switch to another window, the mouse is
 free. It reads keys only while its own window is active.

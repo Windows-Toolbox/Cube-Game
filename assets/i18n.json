@@ -32,8 +32,8 @@
     "en": "Your own enemy pictures"
   },
   "page.skins.hint": {
-    "de": "Lege ein PNG-Bild in den Bilder-Ordner (data\\images neben dem Spiel) und benenne es nach dem Gegner: basic, charger, shooter, sniper, carrier, critter, artillery, fat, cannoneer, shield, laser oder cluster (z. B. shooter.png). Das Spiel zeigt es dann statt des farbigen Quadrats. Male den Gegner nach rechts blickend, er dreht sich mit. Ein durchsichtiger Hintergrund und ein quadratisches Bild sehen am besten aus, die Größe passt das Spiel an. Läufe, Lebenspunkte usw. bleiben wie gehabt. Gilt ab dem nächsten Spielstart; Bild löschen = wieder das Quadrat.",
-    "en": "Put a PNG picture into the pictures folder (data\\images next to the game) and name it after the enemy: basic, charger, shooter, sniper, carrier, critter, artillery, fat, cannoneer, shield, laser or cluster (e.g. shooter.png). The game then shows it instead of the coloured square. Draw the enemy facing right – it turns with it. A transparent background and a square picture look best; the game adjusts the size. Barrels, health pips etc. stay as they are. Applies from the next start of the game; delete the picture to get the square back."
+    "de": "Lege ein PNG-Bild in den Bilder-Ordner (data\\images neben dem Spiel) und benenne es nach dem Gegner: basic, charger, shooter, sniper, carrier, critter, artillery, fat, cannoneer, shield, laser, cluster, commander oder pusher (z. B. shooter.png). Das Spiel zeigt es dann statt des farbigen Quadrats. Male den Gegner nach rechts blickend, er dreht sich mit. Ein durchsichtiger Hintergrund und ein quadratisches Bild sehen am besten aus, die Größe passt das Spiel an. Läufe, Lebenspunkte usw. bleiben wie gehabt. Gilt ab dem nächsten Spielstart; Bild löschen = wieder das Quadrat.",
+    "en": "Put a PNG picture into the pictures folder (data\\images next to the game) and name it after the enemy: basic, charger, shooter, sniper, carrier, critter, artillery, fat, cannoneer, shield, laser, cluster, commander or pusher (e.g. shooter.png). The game then shows it instead of the coloured square. Draw the enemy facing right – it turns with it. A transparent background and a square picture look best; the game adjusts the size. Barrels, health pips etc. stay as they are. Applies from the next start of the game; delete the picture to get the square back."
   },
   "page.skins.open": {
     "de": "Bilder-Ordner öffnen",
@@ -52,8 +52,8 @@
     "en": "Your progress (cores, skill tree, cards, loadout, best times) is in the file “profile.json” in the folder “data” next to the game. Updates leave this folder alone. Copy the file to back it up; to start over, close the game and delete it."
   },
   "page.guide.pc": {
-    "de": "Was dieses Programm an deinem PC tut:\n\n•  Es braucht keine Administratorrechte, keinen Treiber und keinen Dienst.\n•  Während eines Runs bleibt die Maus im Spielfenster. In einem Menü oder wenn du zu einem anderen Fenster wechselst, ist sie frei.\n•  Ins Internet geht das Programm nur, wenn du nach Updates suchst (GitHub).\n•  Alles, was es speichert, liegt im Ordner „data“ neben dem Spiel.",
-    "en": "What this program does to your PC:\n\n•  It needs no administrator rights, no driver and no service.\n•  During a run the mouse stays in the game window. In a menu, or when you switch to another window, it is free.\n•  The program goes online only when you check for updates (GitHub).\n•  Everything it saves is in the folder “data” next to the game."
+    "de": "Was dieses Programm an deinem PC tut:\n\n•  Es braucht keine Admin-Rechte, keinen Treiber und keinen Dienst.\n•  Während eines Runs bleibt die Maus im Spielfenster. In einem Menü oder wenn du zu einem anderen Fenster wechselst, ist sie frei.\n•  Ins Internet geht das Programm nur, wenn du nach Updates suchst (GitHub).\n•  Alles, was es speichert, liegt im Ordner „data“ neben dem Spiel.",
+    "en": "What this program does to your PC:\n\n•  It needs no admin rights, no driver and no service.\n•  During a run the mouse stays in the game window. In a menu, or when you switch to another window, it is free.\n•  The program goes online only when you check for updates (GitHub).\n•  Everything it saves is in the folder “data” next to the game."
   },
   "status.playing": {
     "de": "Läuft",
